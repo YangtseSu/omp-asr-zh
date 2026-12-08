@@ -28,7 +28,7 @@ bundled model are not modified.
 ## Requirements
 
 - Linux with PipeWire or PulseAudio for microphone capture.
-- OMP 18.x with extension and shortcut support.
+- OMP 19.x with extension and shortcut support (tested against 19.4.9).
 - Bun to install this package's dependencies once.
 - `tar` with bzip2 support (`tar -xjf`) for the model archive.
 - A capture tool for live dictation: `parec` (PipeWire/PulseAudio),
@@ -41,7 +41,7 @@ bundled model are not modified.
 From the GitHub release tag:
 
 ```bash
-omp install github:YangtseSu/omp-asr-zh#v0.1.1
+omp install github:YangtseSu/omp-asr-zh#v0.1.2
 ```
 
 From npm:

@@ -3,8 +3,7 @@ import { createRequire } from "node:module";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 
-import type { ExtensionAPI, ExtensionCommandContext } from "@oh-my-pi/pi-coding-agent";
-import type { KeyId } from "@oh-my-pi/pi-tui/app-keybindings";
+import type { ExtensionAPI, ExtensionCommandContext, KeyId } from "@oh-my-pi/pi-coding-agent";
 
 import {
 	ASR_MODEL_ID,

@@ -1,6 +1,6 @@
 {
   "name": "omp-asr-zh",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "OMP extension: local Chinese streaming ASR (sherpa-onnx X-ASR) with live dictation",
   "author": "Yangtse Su",
@@ -39,7 +39,7 @@
     "check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@oh-my-pi/pi-coding-agent": "18.18.1",
+    "@oh-my-pi/pi-coding-agent": "19.4.9",
     "@types/bun": "latest",
     "typescript": "^5.9.3"
   },
